@@ -1,6 +1,6 @@
 # Software-Quality-Engineering-Lab
 
-Course Information:
+## Course Information:
 
 * Course Name: Software Quality Engineering
 * Course Code: SEN-317
