@@ -43,4 +43,4 @@ This repository demonstrates my practical learning and understanding of web auto
 
 ---
 
-## Submitted To: Hassan Raza;
+**Submitted To:** Hassan Raza
