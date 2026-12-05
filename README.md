@@ -1,4 +1,4 @@
-<img width="1920" height="794" alt="Task 3" src="https://github.com/user-attachments/assets/937212f6-c883-4ed6-877e-07ddde6d541a" /># Software-Quality-Engineering-Lab
+# Software-Quality-Engineering-Lab
 
 ## Course Information:
 
